@@ -47,7 +47,14 @@ public class GMRTextItem : GMRItem
     /// </summary>
     [GameMakerProperty("lineSpacing")]
     public float LineSpacing { get; set; }
-
+    
+    /// <summary>
+    /// Similar to sprite origin.
+    /// </summary>
+    [GameMakerProperty("origin")]
+    [GameMakerIgnoreWhenWritingNull]
+    public Origin? OriginType { get; set; }
+    
     /// <summary>
     /// The paragraph spacing of the text.
     /// </summary>
@@ -83,16 +90,25 @@ public class GMRTextItem : GMRItem
     /// </summary>
     [GameMakerProperty("wrap")]
     public bool IsWrapped { get; set; }
-
+    
+    /// <summary>
+    /// Determines the wrapping type of the text.
+    /// </summary>
+    [GameMakerProperty("wrapMode")]
+    [GameMakerIgnoreWhenWritingNull]
+    public GMSequence.AssetTextKeyframe.TextWrapMode WrapMode { get; set; }
+    
     /// <summary>
     /// The X origin of the text.
     /// </summary>
     [GameMakerProperty("xorigin")]
-    public float OriginX { get; set; }
+    [GameMakerIgnoreWhenWritingNull]
+    public float? OriginX { get; set; }
 
     /// <summary>
     /// The Y origin of the text.
     /// </summary>
     [GameMakerProperty("yorigin")]
-    public float OriginY { get; set; }
+    [GameMakerIgnoreWhenWritingNull]
+    public float? OriginY { get; set; }
 }
