@@ -96,7 +96,7 @@ public class GMRTextItem : GMRItem
     /// </summary>
     [GameMakerProperty("wrapMode")]
     [GameMakerIgnoreWhenWritingNull]
-    public GMSequence.AssetTextKeyframe.TextWrapMode WrapMode { get; set; }
+    public GMSequence.AssetTextKeyframe.TextWrapMode? WrapMode { get; set; }
     
     /// <summary>
     /// The X origin of the text.
