@@ -277,6 +277,7 @@ public class GMPSEmitter : ResourceBase
     /// What Emitter to spawn on death.
     /// </summary>
     [GameMakerProperty("spawnOnDeathId")]
+    [GameMakerIgnoreWhenWritingNull]
     public ResourceReference<GMPSEmitter>? SpawnOnDeathId { get; set; }
 
     /// <summary>
@@ -295,6 +296,7 @@ public class GMPSEmitter : ResourceBase
     /// What Emitter to spawn on update.
     /// </summary>
     [GameMakerProperty("spawnOnUpdateId")]
+    [GameMakerIgnoreWhenWritingNull]
     public ResourceReference<GMPSEmitter>? SpawnOnUpdateId { get; set; }
 
     /// <summary>
