@@ -47,18 +47,19 @@ public class AudioEffectParam
     public enum AudioEffectType
     {
         Bitcrusher = 0,
-        Delay = 1, 
-        Gain = 2, 
-        HighPassFilter = 3, 
-        LowPassFilter = 4, 
-        Reverb = 5,
-        Tremolo = 6, 
-        PeakEQ = 7, 
-        Hishelf = 8, 
-        Loshelf = 9, 
-        EQ = 10, 
+        Delay = 1,
+        Gain = 2,
+        Hpf2 = 3,
+        Lpf2 = 4,
+        Reverb1 = 5,
+        Tremolo = 6,
+        PeakEQ = 7,
+        Hishelf = 8,
+        Loshelf = 9,
+        EQ = 10,
         Compressor = 11,
-        Bus = 12, 
+        Bus = 12,
+        Invalid = 13,
     }
     
     public enum AudioEffectValueType
