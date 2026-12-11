@@ -148,5 +148,5 @@ public class GMRUIEffectLayer : GMRUIContainer
     /// Whether the layer is visible.
     /// </summary>
     [GameMakerProperty("visible")]
-    public bool isVisible { get; set; }
+    public bool IsVisible { get; set; }
 }
