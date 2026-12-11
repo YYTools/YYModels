@@ -38,7 +38,7 @@ public class GMTextureGroup : GMBaseGroup
     /// The parent of the texture group.
     /// </summary>
     [GameMakerProperty("groupParent")]
-    public GMTextureGroup GroupParent { get; set; }
+    public ResourceReference<GMTextureGroup> GroupParent { get; set; }
 
     /// <summary>
     /// Whether scaling is allowed.
