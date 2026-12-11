@@ -1,6 +1,6 @@
 namespace YYModels.Models;
 
-[YYVersion(0)]
+[YYVersion(1)]
 public class GMSwitchOptions : GMOptionsBase
 {
     [GameMakerProperty("option_switch_allow_debug_output")]
@@ -17,7 +17,10 @@ public class GMSwitchOptions : GMOptionsBase
 
     [GameMakerProperty("option_switch_enable_npln_libraries")]
     public bool option_switch_enable_npln_libraries { get; set; }
-
+    
+    [GameMakerProperty("option_switch_enable_touchscreen")]
+    public bool option_switch_enable_touchscreen { get; set; }
+    
     [GameMakerProperty("option_switch_gfx_mem_mb")]
     public int option_switch_gfx_mem_mb { get; set; }
 

@@ -8,16 +8,10 @@ public partial class GMSequence
     /// <typeparam name="T">A keyframe class</typeparam>
     /// <example><see cref="Models.GMSequence.AssetKeyframe"/>, <see cref="Models.GMSequence.AnimCurveKeyframe"/></example>
     [YYVersion(0)]
-    public class KeyframeStore<T> : ResourceBase
+    public class KeyframeStore<T> : YYRecordBase
     {
-        [GameMakerIgnore]
-        public new string Name { get; set; }
-        
-        [GameMakerIgnore]
-        public new string ResourceName { get; set; }
-        
         /// <summary>
-        /// Overwrites <see cref="ResourceBase.LegacyResourceType"/> to fix generics.
+        /// Overwrites <see cref="YYRecordBase.LegacyResourceType"/> to fix generics.
         /// </summary>
         [GameMakerProperty("resourceType")]
         public new string LegacyResourceType => this.GetType().Name.Replace("`1", $"<{typeof(T).Name}>");
@@ -35,11 +29,10 @@ public partial class GMSequence
     /// <typeparam name="T">A keyframe class</typeparam>
     /// <example><see cref="Models.GMSequence.AssetKeyframe"/>, <see cref="Models.GMSequence.AnimCurveKeyframe"/></example>
     [YYVersion(0)]
-    
-    public class Keyframe<T> : ResourceBase
+    public class Keyframe<T> : YYRecordBase
     {
         /// <summary>
-        /// Overwrites <see cref="ResourceBase.LegacyResourceType"/> to fix generics.
+        /// Overwrites <see cref="YYRecordBase.LegacyResourceType"/> to fix generics.
         /// </summary>
         [GameMakerProperty("resourceType")]
         public new string LegacyResourceType => this.GetType().Name.Replace("`1", $"<{typeof(T).Name}>");
@@ -88,7 +81,7 @@ public partial class GMSequence
     }
     
     [YYVersion(0)]
-    public class BoolKeyframe : ResourceBase
+    public class BoolKeyframe : YYRecordBase
     {
         /// <summary>
         /// The boolean value for the keyframe.
@@ -98,7 +91,7 @@ public partial class GMSequence
     }
     
     [YYVersion(0)]
-    public class MessageEventKeyframe : ResourceBase
+    public class MessageEventKeyframe : YYRecordBase
     {
         /// <summary>
         /// The messages in the keyframe.
@@ -114,7 +107,7 @@ public partial class GMSequence
     }
     
     [YYVersion(0)]
-    public class AssetKeyframe : ResourceBase
+    public class AssetKeyframe : YYRecordBase
     {
         
     }
@@ -222,7 +215,7 @@ public partial class GMSequence
     }
     
     [YYVersion(0)]
-    public class StringKeyframe : ResourceBase
+    public class StringKeyframe : YYRecordBase
     {
         /// <summary>
         /// The string value in the keyframe.
@@ -253,7 +246,7 @@ public partial class GMSequence
     }
     
     [YYVersion(0)]
-    public class AnimCurveKeyframe : ResourceBase
+    public class AnimCurveKeyframe : YYRecordBase
     {
         /// <summary>
         /// A reference to the animation curve in the keyframe.

@@ -18,7 +18,7 @@ public class GMRItem : ResourceBase
     /// </summary>
     [GameMakerProperty("flexProperties")]
     [GameMakerIgnoreWhenWritingNull]
-    public FlexProperties? FlexProperties { get; set; }
+    public InstanceFlexProps? FlexProperties { get; set; }
 
     /// <summary>
     /// Whether the item is frozen.

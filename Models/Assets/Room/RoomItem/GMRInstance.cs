@@ -47,7 +47,14 @@ public class GMRInstance : GMRItem
     /// </summary>
     [GameMakerProperty("objectId")]
     public ResourceReference<GMObject>? ObjectId { get; set; }
-
+    
+    /// <summary>
+    /// An override for the sprite.
+    /// </summary>
+    [GameMakerProperty("previewSprite")]
+    [GameMakerIgnoreWhenWritingNull]
+    public ResourceReference<GMSprite>? SpriteOverride { get; set; }
+    
     /// <summary>
     /// A list of <see cref="GMOverriddenProperty"/> objects for the instance.
     /// </summary>
@@ -71,12 +78,4 @@ public class GMRInstance : GMRItem
     /// </summary>
     [GameMakerProperty("scaleY")]
     public float ScaleY { get; set; }
-    
-    
-    /// <remarks>Possibly Unused</remarks>
-    [YYVersion(1)]
-    public class InstanceFlexProps : ResourceBase
-    {
-        
-    }
 }

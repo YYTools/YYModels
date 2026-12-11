@@ -10,7 +10,7 @@ namespace YYModels.Models;
 [GameMakerDerivedType(typeof(LinearGradientFillStyleData), "$3")]
 [GameMakerDerivedType(typeof(RadialGradientFillStyleData), "$4")]
 [GameMakerDerivedType(typeof(BitmapFillStyleData), "$5")]
-public class FillStyleData : ResourceBase
+public class FillStyleData
 {
     public enum FillStyleType
     {

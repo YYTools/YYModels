@@ -1,6 +1,7 @@
 namespace YYModels.Models;
 
 [YYVersion(0)]
+[GMResource("particlelib")]
 public class GMPSEmitter : ResourceBase
 {
     /// <summary>

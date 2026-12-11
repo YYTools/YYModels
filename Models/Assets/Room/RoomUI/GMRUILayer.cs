@@ -121,9 +121,32 @@ public class GMRUILayer : GMRUIContainer
     }
 }
 
-/// <remarks>Unused</remarks>
+/// <remarks>Unused but the IDE can still read it and hand us the properties</remarks>
 [YYVersion(0)]
-public class GMRUIEffectLayer : GMRUILayer
+public class GMRUIEffectLayer : GMRUIContainer
 {
+    /// <summary>
+    /// Whether the effect is enabled
+    /// </summary>
+    [GameMakerProperty("effectEnabled")]
+    public bool EffectEnabled { get; set; }
+
+    /// <summary>
+    /// The name of the effect
+    /// </summary>
+    [GameMakerProperty("effectType")]
+    [GameMakerIgnoreWhenWritingNull]
+    public string? EffectType { get; set; }
+
+    /// <summary>
+    /// The properties of the effect.
+    /// </summary>
+    [GameMakerProperty("properties")]
+    public List<EffectProperty> Properties { get; set; } = new();
     
+    /// <summary>
+    /// Whether the layer is visible.
+    /// </summary>
+    [GameMakerProperty("visible")]
+    public bool isVisible { get; set; }
 }

@@ -14,23 +14,23 @@ public partial class GMSequence
     /// A track modifier for visibility.
     /// </summary>
     [YYVersion(0)]
-    public class InvisibleModifier : ResourceBase, IModifier { }
+    public class InvisibleModifier : YYRecordBase, IModifier { }
 
     /// <summary>
     /// A track modifier for locking.
     /// </summary>
     [YYVersion(0)]
-    public class LockedModifier : ResourceBase, IModifier { }
+    public class LockedModifier : YYRecordBase, IModifier { }
     
     /// <summary>
     /// A track modifier for disabling.
     /// </summary>
     [YYVersion(0)]
-    public class DisableModifier : ResourceBase, IModifier { }
+    public class DisableModifier : YYRecordBase, IModifier { }
     
     /// <summary>
     /// A track modifier for linking. (not sure?)
     /// </summary>
     [YYVersion(0)]
-    public class LinkModifier : ResourceBase, IModifier { }
+    public class LinkModifier : YYRecordBase, IModifier { }
 }

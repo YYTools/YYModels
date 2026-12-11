@@ -2,10 +2,19 @@ namespace YYModels.Models;
 
 
 /// <summary>
-/// Transformation data for an item.
+/// Transformation data for an item in a UI layer.
 /// </summary>
-public class FlexProperties
+[YYVersion(1)]
+public class InstanceFlexProps : IResourceBase
 {
+    public string ResourceVersion { get; set; }
+
+    [GameMakerIgnore]
+    public string ResourceName { get; set; }
+
+    [GameMakerProperty("resourceType")]
+    public string ResourceType => nameof(InstanceFlexProps);
+
     /// <summary>
     /// The <see cref="Origin"/> of the item.
     /// </summary>
@@ -19,16 +28,16 @@ public class FlexProperties
     public bool KeepAspectRatio { get; set; }
 
     /// <summary>
-    /// The height of the item.
+    /// Whether to stretch the height of the item.
     /// </summary>
     [GameMakerProperty("stretchHeight")]
-    public bool Height { get; set; }
+    public bool DoHeight { get; set; }
 
     /// <summary>
-    /// The width of the item.
+    /// Whether to stretch the width of the item.
     /// </summary>
     [GameMakerProperty("stretchWidth")]
-    public bool Width { get; set; }
+    public bool DoWidth { get; set; }
 
     /// <summary>
     /// Whether to tile horizontally.

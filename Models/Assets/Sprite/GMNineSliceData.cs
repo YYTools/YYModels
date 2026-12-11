@@ -4,7 +4,7 @@ namespace YYModels.Models;
 /// Nine Slice data for the sprite.
 /// </summary>
 [YYVersion(0)]
-public class GMNineSliceData : ResourceBase
+public class GMNineSliceData : YYRecordBase
 {
     /// <summary>
     /// How much to trim from the bottom.
@@ -22,13 +22,13 @@ public class GMNineSliceData : ResourceBase
     /// The guide color for the Nine Slice editor.
     /// </summary>
     [GameMakerProperty("guideColour")]
-    public List<uint> EditorColor { get; set; } = new();
+    public List<uint> EditorColor { get; set; } = new() { 4294902015U, 4294902015U, 4294902015U, 4294902015U };
 
     /// <summary>
     /// Unknown, related to <see cref="EditorColor"/>?
     /// </summary>
     [GameMakerProperty("highlightColour")]
-    public uint EditorHighlightColor { get; set; }
+    public uint EditorHighlightColor { get; set; } = 1728023040U;
 
     /// <summary>
     /// The highlight style of the Nine Slice data, see <see cref="HighlightStyle"/>.

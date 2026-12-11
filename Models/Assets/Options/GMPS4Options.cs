@@ -92,7 +92,4 @@ public class GMPS4Options : GMOptionsBase
 
     [GameMakerProperty("option_ps4_trophyedit")]
     public string option_ps4_trophyedit { get; set; }
-
-    [GameMakerProperty("option_ps4_version")]
-    public string option_ps4_version { get; set; }
 }

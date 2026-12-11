@@ -1,6 +1,7 @@
 namespace YYModels.Models;
 
 [YYVersion(0)]
+[GMResource("texturegroups")]
 public class GMTextureGroup : GMBaseGroup
 {
     /// <summary>

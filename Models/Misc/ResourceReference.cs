@@ -68,11 +68,11 @@ public class ResourceReference<T> : IResourceReference where T : ResourceBase
         if (attr is not null)
         {
             // folders and datafiles have weird references
-            if (typeof(T) == typeof(GMFolder) || typeof(T) == typeof(GMTextureGroup))
+            if (typeof(T) == typeof(GMFolder))
             {
                 Path = $"{attr.Path}/{name}.yy";
             }
-            else if (typeof(T) == typeof(GMAudioGroup))
+            else if (typeof(T) == typeof(GMAudioGroup) || typeof(T) == typeof(GMTextureGroup))
             {
                 Path = $"{attr.Path}/{name}";
             }

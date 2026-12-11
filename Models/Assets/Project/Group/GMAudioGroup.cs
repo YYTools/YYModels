@@ -1,6 +1,7 @@
 namespace YYModels.Models;
 
 [YYVersion(1)]
+[GMResource("audiogroups")]
 public class GMAudioGroup : GMBaseGroup
 {
     /// <summary>
